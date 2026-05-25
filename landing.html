@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CODIZZ • Coding Quizzes & Resources</title>
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Google Fonts (Inter) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+   <style>
+    :root {
+      --primary-dark: #004085;
+      --primary-light: #3498db;
+      --text-dark: #333;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text-dark);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* ───────────────────────── NAVBAR ───────────────────────── */
+    .navbar {
+      background: #343a40;
+    }
+
+    .navbar-brand,
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link:focus {
+      color: var(--primary-light) !important;
+    }
+
+    /* ──────────────────────── HERO SECTION ─────────────────────── */
+    .hero-section {
+      min-height: 95vh;
+      background: url("assets/img/bg-masthead3.jpg") center/cover no-repeat fixed;
+      position: relative;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .hero-section::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-section .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-section h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 900;
+    }
+
+    .hero-section p {
+      font-size: 1.125rem;
+      max-width: 700px;
+      margin-inline: auto;
+    }
+
+    /* ──────────────────────── GLOBAL BUTTONS ─────────────────────── */
+    .btn-gradient {
+      background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary-dark) 100%);
+      border: none;
+      color: #fff !important;
+      font-weight: 600;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .btn-gradient:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+      color: #fff;
+    }
+
+    /* ──────────────────────── SECTION HEADINGS ─────────────────────── */
+    .section-title {
+      font-weight: 800;
+      margin-bottom: 1rem;
+      color: var(--primary-dark);
+    }
+
+    /* ──────────────────────── READ SECTION ─────────────────────── */
+    #read .card {
+      border: none;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    #read .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    /* ──────────────────────── QUIZ CARDS ─────────────────────── */
+    .card-language {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: none;
+    }
+
+    .card-language:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+    }
+
+    .card-language img {
+      max-height: 160px;
+      object-fit: contain;
+    }
+
+    /* ──────────────────────── TEAM AVATARS ─────────────────────── */
+    #team .card {
+      border: none;
+      text-align: center;
+    }
+
+    #team .card-img-top {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin: 0 auto 1rem;
+    }
+
+    /* ──────────────────────── FOOTER ─────────────────────── */
+    footer {
+      background: #00325a; /* footer updated to suit theme */
+      color: #eee;
+    }
+
+    footer a {
+      color: var(--primary-light);
+    }
+
+    textarea.form-control {
+      resize: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- ───────────────────────── NAVBAR ───────────────────────── -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">CODIZZ!!</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#read">Read</a></li>
+          <li class="nav-item"><a class="nav-link" href="#quiz">Quiz</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ──────────────────────── HERO / HOME ─────────────────────── -->
+  <section id="home" class="hero-section">
+    <div class="container">
+      <h1 class="mb-4">Welcome to CODIZZ!</h1>
+      <p class="lead mb-5">Empowering students to master coding concepts through interactive reading & quizzes. Level‑up your coding journey with us!</p>
+      <a href="#read" class="btn btn-gradient btn-lg">Get Started</a>
+    </div>
+  </section>
+
+
+  <!-- ──────────────────────── READ SECTION ─────────────────────── -->
+   <!-- Feedback and Importance Section -->
+<section id="about" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="section-title mb-4">🚀 Why CODIZZ Matters</h2>
+    <div class="row justify-content-center align-items-center">
+     
+      <div class="col-lg-6">
+        <div class="p-3 text-start">
+          <h5 class="fw-bold text-primary">Fuel Your Learning Journey</h5>
+          <p>
+            CODIZZ empowers learners by turning theory into interactive knowledge. Whether you're brushing up on basics or preparing for interviews, our platform transforms the way you understand code.
+          </p>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-check-circle text-success me-2"></i>Quick & Focused Quizzes</li>
+            <li><i class="fas fa-check-circle text-success me-2"></i>Real-time Learning Feedback</li>
+            <li><i class="fas fa-check-circle text-success me-2"></i>Language-wise Study Paths</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <section id="read" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Read • Quick Summaries</h2>
+      <p class="text-center mb-5">Unlock your full potential by exploring concise language guides before you tackle the quizzes.</p>
+
+
+      <div class="row g-4">
+        <!-- CARD TEMPLATE -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <i class="fa-solid fa-code fa-3x text-primary-light mb-3"></i>
+                <h5 class="card-title fw-bold">C Language</h5>
+                <p class="card-text small">Foundational procedural programming language that powers operating systems & embedded devices.</p>
+              </div>
+              <a href="/c info.html" target="_blank" class="btn btn-gradient mt-3">Read C Guide</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <i class="fa-solid fa-laptop-code fa-3x text-primary-light mb-3"></i>
+                <h5 class="card-title fw-bold">C++ Language</h5>
+                <p class="card-text small">Object‑oriented extension of C that powers game engines, browsers & high‑performance apps.</p>
+              </div>
+              <a href="/CPPINFO.HTML" target="_blank" class="btn btn-gradient mt-3">Read C++ Guide</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <i class="fa-brands fa-css3-alt fa-3x text-primary-light mb-3"></i>
+                <h5 class="card-title fw-bold">CSS</h5>
+                <p class="card-text small">Style sheet language that brings web pages to life with layouts, colors & animations.</p>
+              </div>
+              <a href="/CSSINFO.HTML" target="_blank" class="btn btn-gradient mt-3">Read CSS Guide</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <i class="fa-brands fa-html5 fa-3x text-primary-light mb-3"></i>
+                <h5 class="card-title fw-bold">HTML</h5>
+                <p class="card-text small">Markup language for structuring content on the web — the backbone of every site.</p>
+              </div>
+              <a href="/HTMLINFO.HTML" target="_blank" class="btn btn-gradient mt-3">Read HTML Guide</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 text-center">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <i class="fa-brands fa-java fa-3x text-primary-light mb-3"></i>
+                <h5 class="card-title fw-bold">Java</h5>
+                <p class="card-text small">Robust, platform‑independent language used for enterprise software, Android & more.</p>
+              </div>
+              <a href="/JAVAINFO.HTML" target="_blank" class="btn btn-gradient mt-3">Read Java Guide</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="#quiz" class="btn btn-gradient btn-lg">Jump to Quizzes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ──────────────────────── QUIZ SECTION ─────────────────────── -->
+  <section id="quiz" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">Quiz • Choose a Language</h2>
+      <div class="row g-4 row-cols-1 row-cols-sm-2 row-cols-lg-3">
+        <!-- LANGUAGE QUIZ CARD -->
+        <div class="col">
+          <div class="card card-language h-100 text-center">
+            <a href="home2.html"><img src="assets/img/portpolio/fullsize/i2.png" class="card-img-top" alt="C"></a>
+            <div class="card-body"><h5 class="fw-bold mb-0">C</h5></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card card-language h-100 text-center">
+            <a href="home.html" target="_blank"><img src="assets/img/portpolio/fullsize/i3.png" class="card-img-top" alt="C++"></a>
+            <div class="card-body"><h5 class="fw-bold mb-0">C++</h5></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card card-language h-100 text-center">
+            <a href="home3.html" target="_blank"><img src="assets/img/portpolio/fullsize/i1.png" class="card-img-top" alt="CSS"></a>
+            <div class="card-body"><h5 class="fw-bold mb-0">CSS</h5></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card card-language h-100 text-center">
+            <a href="home1.html" target="_blank"><img src="assets/img/portpolio/fullsize/i5.png" class="card-img-top" alt="HTML"></a>
+            <div class="card-body"><h5 class="fw-bold mb-0">HTML</h5></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card card-language h-100 text-center">
+            <a href="home4.html" target="_blank"><img src="assets/img/portpolio/fullsize/i8.jpg" class="card-img-top" alt="Java"></a>
+            <div class="card-body"><h5 class="fw-bold mb-0">Java</h5></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="user-feedback" class="py-5 bg-white">
+  <div class="container">
+    <h2 class="section-title text-center mb-4">What Learners Say</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="card p-3 h-100 shadow-sm">
+          <p>“CODIZZ quizzes really helped me solidify C++ concepts and track my understanding.”</p>
+          <small class="text-muted">— Aayushi M.</small>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3 h-100 shadow-sm">
+          <p>“Clean UI, quick questions, and focused learning. Highly recommended for CSS and HTML learners.”</p>
+          <small class="text-muted">— Rajesh V.</small>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3 h-100 shadow-sm">
+          <p>“I loved the Java section. The feedback helped me focus on my weak areas instantly!”</p>
+          <small class="text-muted">— Neha S.</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ──────────────────────── TEAM SECTION ─────────────────────── -->
+  <section id="team" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Meet the Team</h2>
+      <p class="text-center mb-5">Passionate creators behind CODIZZ.</p>
+      <div class="row g-4 justify-content-center">
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 p-3">
+            <img src="assets/img/portpolio/fullsize/contact1.jpg" class="card-img-top" alt="Shaily R Ghate" />
+            <div class="card-body">
+              <h5 class="fw-bold">Shaily R Ghate</h5>
+              <p class="small mb-2 text-muted">Frontend Developer · UI/UX Designer</p>
+              <a href="mailto:shaily@example.com" class="btn btn-gradient btn-sm"><i class="fa-solid fa-envelope me-2"></i>Email</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 p-3">
+            <img src="assets/img/portpolio/fullsize/contact1.jpg" class="card-img-top" alt="Trupti S Deshmukh" />
+            <div class="card-body">
+              <h5 class="fw-bold">Trupti S Deshmukh</h5>
+              <p class="small mb-2 text-muted">Frontend Developer · Content Writer</p>
+              <a href="mailto:trupti@example.com" class="btn btn-gradient btn-sm"><i class="fa-solid fa-envelope me-2"></i>Email</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Feedback Form Section -->
+<section id="feedback" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="section-title mb-4">Share Your Thoughts</h2>
+    <p class="mb-4">We value your feedback and strive to make CODIZZ better!</p>
+    <form class="mx-auto" style="max-width: 600px;">
+      <div class="form-floating mb-3">
+        <textarea class="form-control" placeholder="Leave a comment here" id="feedbackText" style="height: 100px"></textarea>
+        <label for="feedbackText">Your Feedback</label>
+      </div>
+      <button type="submit" class="btn btn-gradient btn-sm">Send</button>
+    </form>
+  </div>
+</section>
+
+  <!-- ──────────────────────── FOOTER ─────────────────────── -->
+  <footer class="py-4">
+    <div class="container text-center">
+      <p class="mb-3">Thank you for being part of our community — your support keeps us coding! 🚀</p>
+      <div class="mb-3">
+        <a class="btn btn-gradient btn-sm rounded-circle me-2" href="#"><i class="fab fa-facebook-f"></i></a>
+        <a class="btn btn-gradient btn-sm rounded-circle me-2" href="#"><i class="fab fa-twitter"></i></a>
+        <a class="btn btn-gradient btn-sm rounded-circle me-2" href="#"><i class="fab fa-github"></i></a>
+        <a class="btn btn-gradient btn-sm rounded-circle" href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <small class="d-block">© <span id="year"></span> CODIZZ — All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- ──────────────────────── SCRIPTS ─────────────────────── -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // dynamic year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

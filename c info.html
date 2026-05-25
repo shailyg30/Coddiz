@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Read for C Language</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url("assets/img/bg-masthead1.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: auto;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #343a40;">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">CODIZZ!!</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="landing.html">Back</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+    <div class="container my-5 p-4 bg-white rounded shadow">
+       <h1 class="mb-4 text-center">
+  <small class="text-body-secondary">C Language: History & Key Topics</small>
+</h1>
+
+
+        <section class="mb-4">
+            <h2 class="h4">Overview</h2>
+            <ul>
+                <li>C was developed by Dennis Ritchie at Bell Labs in the early 1970s.</li>
+                <li>It is foundational for system programming and operating system development (notably Unix).</li>
+                <li>C has influenced many languages, including C++, C#, and Java.</li>
+            </ul>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="h5">Naming Rules and Conventions</h2>
+            <ul>
+                <li>Variable names are case-sensitive and must start with a letter or underscore.</li>
+                <li>Special characters and starting with digits are not allowed.</li>
+                <li>All keywords (e.g., <code>int</code>, <code>float</code>, <code>return</code>) are lowercase.</li>
+            </ul>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="h5">Syntax and Expressions</h2>
+            <ul>
+                <li>Statements must end with a semicolon.</li>
+                <li>Proper syntax and formatting are required for valid expressions.</li>
+            </ul>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="h5">Constants and Directives</h2>
+            <ul>
+                <li>Use <code>const</code> for variables that should not change.</li>
+                <li>Include standard libraries with <code>#include &lt;stdio.h&gt;</code> for functions like <code>scanf()</code> and <code>printf()</code>.</li>
+                <li>Preprocessor directives (<code>#ifdef</code>, <code>#define</code>, <code>#endif</code>) are used for conditional compilation and macros.</li>
+            </ul>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="h5">Loops and Iteration</h2>
+            <ul>
+                <li>Use <code>for</code>, <code>while</code>, and <code>do-while</code> loops for repeated execution of code blocks.</li>
+            </ul>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="h5">Expressions and Operators</h2>
+            <ul>
+                <li>Logical and relational expressions return 0 (false) or 1 (true).</li>
+                <li>Operators like <code>+</code> (addition) and <code>!</code> (negation) are fundamental.</li>
+            </ul>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="h5">Compilers and Data Types</h2>
+            <ul>
+                <li>The compiler translates high-level code into machine instructions.</li>
+                <li><code>float</code> and <code>double</code> differ in precision; <code>double</code> is more precise.</li>
+            </ul>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="h5">Functions and Modularity</h2>
+            <ul>
+                <li>Functions promote code reuse and modularity.</li>
+                <li><code>printf()</code> is used for output and debugging.</li>
+                <li>The <code>break</code> statement can terminate loops early.</li>
+            </ul>
+        </section>
+
+        <!-- Advantages and Disadvantages Table -->
+        <section class="mb-4">
+            <h2 class="h4 mt-5 text-center">C Language Advantages and Disadvantages</h2>
+            <div class="table-responsive">
+                <table class="table table-bordered align-middle">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>Advantages</th>
+                            <th>Disadvantages</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Efficiency: High performance and speed</td><td>Complex Syntax: Difficult for beginners</td></tr>
+                        <tr><td>Portability: Runs on various hardware</td><td>Lack of Object-Oriented Features</td></tr>
+                        <tr><td>Low-Level Access: Direct memory manipulation</td><td>Manual Memory Management: Prone to errors</td></tr>
+                        <tr><td>Rich Standard Library: Many built-in functions</td><td>No Built-in Exception Handling</td></tr>
+                        <tr><td>Modularity: Supports modular programming</td><td>Low-Level Access: Can lead to hard-to-debug errors</td></tr>
+                        <tr><td>Widely Used: Popular in various fields</td><td>Security: Susceptible to vulnerabilities</td></tr>
+                        <tr><td>Strong Foundation: Helps in learning other languages</td><td></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <!-- Bootstrap JS Bundle (with Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

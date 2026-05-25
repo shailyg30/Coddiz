@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Read for Java Language</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body{
+            background-image:url("assets/img/bg-masthead1.jpg");
+            background-size:cover;
+            background-position:center;
+        }
+        table{
+            border-collapse:collapse;
+            width:80%;
+            margin:auto;
+        }
+        th,td{
+            border:1px solid #000;
+            padding:10px;
+            text-align:left;
+        }
+        th{background:#f2f2f2;}
+    </style>
+</head>
+<body>
+
+<!-- ───────────────────── Navbar ───────────────────── -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#343a40;">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">CODIZZ!!</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" href="landing.html">Back</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ───────────────────── Page Content ───────────────────── -->
+<div class="container my-5 p-4 bg-white rounded shadow">
+    <h1 class="mb-4 text-center">
+        <small class="text-body-secondary">Java: History &amp; Key Topics</small>
+    </h1>
+
+    <!-- Overview -->
+    <section class="mb-4">
+        <h2 class="h4">Overview</h2>
+        <p>
+            <strong>Java</strong> is a high‑level, class‑based, object‑oriented programming language created by <em>James Gosling</em> at Sun Microsystems and publicly released in 1995.
+            Its hallmark is the mantra <em>“Write Once, Run Anywhere.”</em> Java source files (<code>.java</code>) are compiled into bytecode (<code>.class</code>) that executes on any device equipped with a <abbr title="Java Virtual Machine">JVM</abbr>,
+            making Java platform‑independent.
+        </p>
+    </section>
+
+    <!-- History timeline -->
+    <section class="mb-4">
+        <h2 class="h5">Historical Milestones</h2>
+        <ul>
+            <li><strong>1991 – Oak:</strong> Gosling’s team begins work on a language for set‑top boxes.</li>
+            <li><strong>1995 – Java 1.0:</strong> Netscape ships Java‑enabled browser; applets take off.</li>
+            <li><strong>1998 – Java 2 (J2SE 1.2):</strong> Swing GUI, collections framework, HotSpot JVM.</li>
+            <li><strong>2004 – Java 5:</strong> Generics, annotations, <code>enum</code>, and enhanced for‑loop.</li>
+            <li><strong>2011:</strong> Oracle acquires Sun; Java 7 introduces try‑with‑resources.</li>
+            <li><strong>2014 – Java 8:</strong> Lambda expressions, streams, default interface methods.</li>
+            <li><strong>2017 → present:</strong> Six‑month release cadence (Java 9–22); modules, records, pattern matching, virtual threads (<em>Project Loom</em>).</li>
+        </ul>
+    </section>
+
+    <!-- Core OOP concepts -->
+    <section class="mb-4">
+        <h2 class="h5">Core Concepts</h2>
+        <ul>
+            <li><strong>Object‑Oriented Paradigm:</strong> Encapsulation, inheritance, polymorphism, abstraction.</li>
+            <li><strong>Memory Management:</strong> Automatic garbage collection eliminates most manual deallocation bugs.</li>
+            <li><strong>Exception Handling:</strong> Structured <code>try / catch / finally</code> blocks and checked exceptions promote robust code.</li>
+            <li><strong>Access Modifiers:</strong> <code>public</code>, <code>protected</code>, <code>private</code>, and package‑private control visibility.</li>
+            <li><strong>Multithreading:</strong> Lightweight threads plus higher‑level utilities in <code>java.util.concurrent</code>.</li>
+        </ul>
+    </section>
+
+    <!-- Advanced topics -->
+    <section class="mb-4">
+        <h2 class="h5">Advanced Topics</h2>
+        <ul>
+            <li><strong>Generics &amp; Type Erasure:</strong> Compile‑time safety with runtime compatibility.</li>
+            <li><strong>Lambda Expressions &amp; Streams:</strong> Functional‑style operations on collections.</li>
+            <li><strong>Modules (JPMS):</strong> Strong encapsulation and reliable configuration since Java 9.</li>
+            <li><strong>Records &amp; Sealed Classes:</strong> Concise data carriers and controlled inheritance.</li>
+            <li><strong>Virtual Threads:</strong> Millions of lightweight threads for scalable concurrency (previewed in Java 19; stable in 21).</li>
+            <li><strong>Garbage‑Collection Algorithms:</strong> G1, ZGC, Shenandoah, and Serial/Parallel collectors optimize different workloads.</li>
+        </ul>
+    </section>
+
+    <!-- Java ecosystem -->
+    <section class="mb-4">
+        <h2 class="h5">Java Ecosystem</h2>
+        <p>
+            Beyond the core language, Java boasts a vast ecosystem:
+        </p>
+        <ul>
+            <li><strong>Tools:</strong> <abbr title="Java Development Kit">JDK</abbr>, Maven, Gradle, Javadoc, JLink.</li>
+            <li><strong>IDEs:</strong> IntelliJ IDEA, Eclipse, NetBeans, VS Code (with extensions).</li>
+            <li><strong>Frameworks:</strong> Spring Boot, Jakarta EE, Hibernate, Micronaut, Quarkus.</li>
+            <li><strong>Mobile:</strong> Android’s primary language until Kotlin’s rise (and still fully supported).</li>
+            <li><strong>Cloud &amp; Microservices:</strong> Used widely in containerized, scalable architectures.</li>
+        </ul>
+    </section>
+
+    <!-- Tips -->
+    <section class="mb-4">
+        <h2 class="h5">Tips for Learning &amp; Mastering Java</h2>
+        <ul>
+            <li>Start with CLI projects, then progress to GUI, web, or Android.</li>
+            <li>Read <em>Effective Java</em> (Joshua Bloch) for idiomatic best practices.</li>
+            <li>Experiment with modern features in the latest JDK; keep pace with the six‑month release cycle.</li>
+            <li>Use unit‑testing frameworks like JUnit 5 and TestNG early.</li>
+            <li>Study source code of open‑source libraries on GitHub to learn design patterns.</li>
+        </ul>
+    </section>
+
+    <!-- Advantages & Disadvantages -->
+    <section class="mb-4">
+        <h2 class="h4 text-center mt-5">Java Advantages and Disadvantages</h2>
+        <div class="table-responsive">
+            <table class="table table-bordered align-middle">
+                <thead class="table-primary">
+                    <tr>
+                        <th>Advantages</th>
+                        <th>Disadvantages</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Platform independence via JVM (“Write Once, Run Anywhere”).</td>
+                        <td>Extra JVM layer can cause slower raw performance vs. native C/C++.</td>
+                    </tr>
+                    <tr>
+                        <td>Rich, consistent, backward‑compatible standard library.</td>
+                        <td>Verbose syntax—simple tasks often require many lines of code.</td>
+                    </tr>
+                    <tr>
+                        <td>Automatic garbage collection reduces memory‑management bugs.</td>
+                        <td>Higher memory footprint and longer startup due to JVM.</td>
+                    </tr>
+                    <tr>
+                        <td>Strong security model (byte‑code verifier, sandboxing, cryptography APIs).</td>
+                        <td>Limited access to low‑level system programming and hardware.</td>
+                    </tr>
+                    <tr>
+                        <td>Massive community, tooling, and long‑term vendor support.</td>
+                        <td>Oracle’s licensing for commercial JDK distributions can be confusing.</td>
+                    </tr>
+                    <tr>
+                        <td>Highly scalable—powers enterprise servers, big‑data platforms, and Android.</td>
+                        <td>Legacy GUI toolkits (Swing/AWT) feel dated compared with modern UI frameworks.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</div>
+
+<!-- ───────────────────── Scripts ───────────────────── -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

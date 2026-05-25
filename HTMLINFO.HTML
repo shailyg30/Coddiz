@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Read for HTML Language</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url("assets/img/bg-masthead1.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: auto;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Dark Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #343a40;">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">CODIZZ!!</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" href="landing.html">Back</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<div class="container my-5 p-4 bg-white rounded shadow">
+    <h1 class="mb-4 text-center">
+        <small class="text-body-secondary">HTML: History & Key Topics</small>
+    </h1>
+
+ <section class="mb-4">
+    <p>
+        HTML, or <strong>HyperText Markup Language</strong>, is the fundamental building block of the web. It provides the basic structure for all websites, allowing developers to organize and present content such as text, images, links, videos, and interactive elements in a browser-readable format.
+    </p>
+    <p>
+        The language was invented by <strong>Tim Berners-Lee</strong> in 1991 while working at CERN. His goal was to help scientists share research papers using hypertext, a system where documents are interlinked. This breakthrough laid the foundation for the modern World Wide Web. Initially, HTML supported only a few tags for headings, paragraphs, and links.
+    </p>
+    <p>
+        In 1995, HTML 2.0 became the first standardized version by the Internet Engineering Task Force (IETF). Later versions added more capabilities:
+        <ul>
+            <li><strong>HTML 3.2</strong> (1997): Introduced tables, scripting support, and applets.</li>
+            <li><strong>HTML 4.01</strong> (1999): Added greater support for CSS and accessibility.</li>
+            <li><strong>HTML5</strong> (2014): A major update developed by W3C and WHATWG that brought in support for video, audio, canvas, semantic tags, and various JavaScript-based APIs.</li>
+        </ul>
+    </p>
+    <p>
+        HTML5 significantly changed how websites are built. It introduced semantic elements like <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;nav&gt;</code> to improve code readability and SEO. It also added multimedia elements such as <code>&lt;video&gt;</code> and <code>&lt;audio&gt;</code>, eliminating the need for external plugins like Flash.
+    </p>
+    <p>
+        In addition to static content, HTML5 provides a richer set of APIs such as:
+        <ul>
+            <li><strong>Geolocation API</strong>: For accessing user location.</li>
+            <li><strong>Drag and Drop API</strong>: Enables drag-and-drop functionality on web pages.</li>
+            <li><strong>Web Storage API</strong>: Allows websites to store data locally on a user's browser.</li>
+        </ul>
+    </p>
+    <p>
+        HTML also plays a critical role in building <strong>responsive web designs</strong>. When combined with CSS3 and frameworks like Bootstrap, developers can create web pages that automatically adjust to different screen sizes, improving the user experience on phones, tablets, and desktops.
+    </p>
+    <p>
+        <strong>Accessibility</strong> is another key focus of modern HTML. Developers use tags like <code>&lt;alt&gt;</code> for images and <code>role</code> or ARIA attributes to make content readable by screen readers, ensuring that websites are usable by people with disabilities.
+    </p>
+    <p>
+        In summary, HTML has evolved from a simple document markup tool into a powerful language capable of supporting complex web applications. It remains the <strong>backbone of the web</strong>, enabling developers to build interactive, multimedia-rich, and accessible websites that reach billions of users across the world.
+    </p>
+</section>
+
+
+    <!-- Advantages and Disadvantages Table -->
+    <section class="mb-4">
+        <h2 class="h4 text-center mt-5">HTML Advantages and Disadvantages</h2>
+        <div class="table-responsive">
+            <table class="table table-bordered align-middle">
+                <thead class="table-primary">
+                    <tr>
+                        <th>Advantages</th>
+                        <th>Disadvantages</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Easy to Learn and Use: HTML is simple and beginner-friendly.</td>
+                        <td>Static: HTML cannot create dynamic content on its own.</td>
+                    </tr>
+                    <tr>
+                        <td>Widely Supported: Works across all browsers and devices.</td>
+                        <td>Browser Compatibility: Rendering may differ across browsers.</td>
+                    </tr>
+                    <tr>
+                        <td>Free and Open: No cost and open standards.</td>
+                        <td>Not Ideal for Large Projects Alone.</td>
+                    </tr>
+                    <tr>
+                        <td>Integrates Easily with CSS and JavaScript.</td>
+                        <td>Limited Styling Without CSS.</td>
+                    </tr>
+                    <tr>
+                        <td>SEO Friendly and Well-Documented.</td>
+                        <td>Security Issues like XSS can occur if misused.</td>
+                    </tr>
+                    <tr>
+                        <td>Large Community and Learning Resources.</td>
+                        <td>Limited Functionality Without Other Languages.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</div>
+
+<!-- Bootstrap JS Bundle (with Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
